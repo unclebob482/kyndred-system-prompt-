@@ -228,4 +228,4 @@ The app’s own copy lists `contact@getkyndred.com` for contact. If you are the 
 
 ## Credits
 
-Research notes and recovered prompt published by [@unclebob482](https://github.com/unclebob482), with assistance from an OpenCode coding agent for local bundle inspection, request testing, and write-up. Conducted on own accounts; no third-party user data accessed.
+Research notes and recovered prompt published by [@unclebob482](https://github.com/unclebob482), with assistance from an OpenCode coding agent deepseek for local bundle inspection, request testing, and write-up. Conducted on own accounts; no third-party user data accessed.
