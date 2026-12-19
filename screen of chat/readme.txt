@@ -1,0 +1,1 @@
+This is a compilation of chat screenshots and the whole entire chat if you would like to debug it or figure out if you could use it on the other characters. Prompts to deepseek.
